@@ -1,5 +1,33 @@
 # Workshop Setup Instructions: Sound In Motion
 
+## Table of Contents
+
+- [Downloads](#downloads)
+- [OddBalls](#oddballs)
+  - [Hardware Setup](#hardware-setup)
+  - [Gesture Reference](#gesture-reference)
+  - [Ableton Live (all versions)](#ableton-live-all-versions)
+  - [SuperCollider](#supercollider)
+- [Accelerometer](#accelerometer)
+  - [Smartphone & WiFi](#smartphone--wifi)
+  - [Android Setup](#android-setup)
+  - [iOS Setup](#ios-setup)
+  - [Ableton Suite](#ableton-suite)
+  - [Ableton Standard / Lite](#ableton-standard--lite)
+  - [SuperCollider](#supercollider-1)
+- [Kinect Camera Tracking](#kinect-camera-tracking)
+  - [Kinect + TouchDesigner (Windows only)](#kinect--touchdesigner-windows-only)
+  - [Ableton Suite](#ableton-suite-1)
+  - [Ableton Standard / Lite](#ableton-standard--lite-1)
+  - [SuperCollider](#supercollider-2)
+- [Contact Microphones](#contact-microphones)
+  - [Hardware](#hardware)
+  - [Ableton Live Suite](#ableton-live-suite)
+  - [Ableton Standard / Lite + SuperCollider](#ableton-standard--lite--supercollider)
+  - [SuperCollider Notes](#supercollider-notes)
+
+---
+
 ## Downloads
 
 - [Download the examples (SoundInMotion v1.1)](https://github.com/inkuele/SoundInMotion/archive/refs/tags/1.1.zip)
