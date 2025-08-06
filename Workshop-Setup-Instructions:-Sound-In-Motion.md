@@ -48,7 +48,9 @@
 
 ### Ableton Live (all versions)
 
-1. Open project: `OddBall/AbletonLive/OddBall Project/OddBall.als`
+1. Open project: 
+    `OddBall/AbletonLive/OddBall.als` (for Standard or Suite versions, both 11 or 12)
+    `OddBall/AbletonLive/OddBall_lite.als` (for Ableton Lite version)
 2. In MIDI Preferences, enable *Remote* on OddBall input.
 3. MIDI gesture data appears across tracks — unmute/mute to hear gestures.
 
@@ -83,7 +85,7 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 - [Zigsim App (free)](https://apps.apple.com/us/app/zig-sim/id1112909974)
   - Zigsim sends OSC messages as `/ZIGSIM/[your-phone-id]/accel`
   - Use a tool like *Protokol* to verify address
-  - Update `[route]` object in Max patch accordingly
+  - Update `[route]` object in Max patch accordingly, for example: [route /ZIGSIM/YOUR-PHONE-ID/accel]
 
 - [TouchOSC (paid)](https://hexler.net/touchosc)
   - [mk1 version (cheaper)](https://apps.apple.com/de/app/touchosc-mk1/id288120394)
@@ -94,8 +96,10 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 
 ### Ableton Suite
 
-- Open: `Accelerometer/accelorometer.als` *(for Android)*  
-  or `Accelerometer/accelorometer_touchosc.als` *(for TouchOSC)*
+- Depending on which smartphone app you use and which Ableton version you have:
+  - Android with sensor2osc: `Accelerometer/accelorometer11_sensor2osc.als` or `Accelerometer/accelorometer12_sensor2osc.als`
+  - iOS with Touchosc: `Accelerometer/accelorometer11_touchosc.als` or `Accelerometer/accelorometer12_touchosc.als`
+  - iOS with ZIGSIM: `Accelerometer/accelorometer11_zigsim.als` or `Accelerometer/accelorometer12_zigsim.als`
 
 - If using Zigsim: update `[route]` object with correct OSC address
 - Track 1 shows OSC monitor (check for data)
@@ -119,7 +123,7 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
    - Track 1, Device 1 → Knobs 1 & 2
    - Track 2, Device 1 → Knob 1
 5. Confirm AbletonOSC is running (check for `AbletonOSC: Listening on port 11000`)
-6. Run `data_processing.py`
+6. Run `python data_processing.py`
 7. Activate Sensors2OSC on phone
 8. Move phone to control filter cutoff
 
@@ -148,8 +152,8 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 
 ### Ableton Suite
 
-- Open: `Camera tracking/AbletonLive/cameraTracking Project/cameraTracking.als`
-- Should receive data from TouchDesigner
+- Open: `Camera tracking/AbletonLive/cameraTracking Project/cameraTracking11.als` or `Camera tracking/AbletonLive/cameraTracking Project/cameraTracking12.als`
+- you should now receive data from TouchDesigner
 
 ---
 
@@ -187,9 +191,14 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 
 ### Ableton Live Suite
 
-- Open: `ContactMic/Ableton/contactMic.als`
+- Open: `ContactMic/Ableton/contactMic11.als` or `ContactMic/Ableton/contactMic12.als`
 - Track 1: check incoming audio
 - Track 2: Envelope Follower controls synth
+
+#### Example with triggering
+
+- Open: `ContactMic/Ableton/contactMic11_triggering.als` or `ContactMic/Ableton/contactMic12_triggering.als`
+- now the incoming sound can trigger an event. set the threshold depending on your taste and usage
 
 ---
 
@@ -211,7 +220,7 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 
 ---
 
-### SuperCollider Notes
+### SuperCollider 
 
 - Choose sound in GUI
 - Use NdefMixer and plots
