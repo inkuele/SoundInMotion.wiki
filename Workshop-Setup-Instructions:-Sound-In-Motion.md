@@ -30,8 +30,7 @@
 
 ## Downloads
 
-- [Download the examples (SoundInMotion v1.1)](https://github.com/inkuele/SoundInMotion/archive/refs/tags/1.1.zip)
-- [OddBall Examples for SuperCollider](https://github.com/inkuele/oddball/archive/refs/tags/1.0.zip)
+- [Download the examples (SoundInMotion](https://github.com/inkuele/SoundInMotion/releases/latest)
 
 ---
 
