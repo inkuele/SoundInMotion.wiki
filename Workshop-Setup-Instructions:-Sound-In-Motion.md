@@ -15,8 +15,8 @@
   - [Ableton Suite](#ableton-suite)
   - [Ableton Standard / Lite](#ableton-standard--lite)
   - [SuperCollider](#supercollider-1)
-- [Kinect Camera Tracking](#kinect-camera-tracking)
-  - [Kinect + TouchDesigner (Windows only)](#kinect--touchdesigner-windows-only)
+- [Video Camera Tracking](#kinect-camera-tracking)
+  - [Camera + TouchDesigner)](#kinect--touchdesigner-windows-only)
   - [Ableton Suite](#ableton-suite-1)
   - [Ableton Standard / Lite](#ableton-standard--lite-1)
   - [SuperCollider](#supercollider-2)
@@ -137,15 +137,14 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 
 ---
 
-## Kinect Camera Tracking
+## Video Camera Tracking
 
-### Kinect + TouchDesigner (Windows only)
+### Video Camera + TouchDesigner (Windows only)
 
-- Connect Kinect to computer
 - Install TouchDesigner
-- Open: `Camera tracking/frame-difference_granular.toe`
-- Click red frame & select Kinect sensor
-- You should see live video from Kinect
+- Connect the webcam to your computer (if not already connected)
+- Open: `Camera tracking/frame-difference_webcam.toe`
+- You should see live video from the video camera
 
 ---
 
@@ -162,7 +161,7 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
    - **macOS**: Use IAC Driver
    - **Windows**: Install [LoopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)
 
-2. Open: `Camera tracking/frame-difference_granular.toe`
+2. Open: `Camera tracking/frame-difference_webcam.toe`
 3. Select Kinect sensor
 4. Open: `Camera tracking/AbletonLive/cameraTracking_lite Project/cameraTracking_lite.als`
 
@@ -170,7 +169,7 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 
 ### SuperCollider
 
-- Open: `Camera tracking/frame-difference_granular.toe`
+- Open: `Camera tracking/frame-difference_webcam.toe`
 - Select Kinect sensor
 - In `Camera tracking/SC/`, try:
   - `granulator.scd`: granular synth
