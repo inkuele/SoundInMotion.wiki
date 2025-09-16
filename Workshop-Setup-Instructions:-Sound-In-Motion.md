@@ -16,7 +16,7 @@
   - [Ableton Standard / Lite](#ableton-standard--lite)
   - [SuperCollider](#supercollider-1)
 - [Video Camera Tracking](#video-camera-tracking)
-  - [Camera + TouchDesigner](#video-camera-touchdesigner)
+  - [Video Camera + TouchDesigner](#video-camera--touchdesigner)
   - [Ableton Suite](#ableton-suite-1)
   - [Ableton Standard / Lite](#ableton-standard--lite-1)
   - [SuperCollider](#supercollider-2)
