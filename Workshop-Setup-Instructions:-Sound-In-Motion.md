@@ -16,7 +16,7 @@
   - [Ableton Standard / Lite](#ableton-standard--lite)
   - [SuperCollider](#supercollider-1)
 - [Video Camera Tracking](#kinect-camera-tracking)
-  - [Camera + TouchDesigner)](#kinect--touchdesigner-windows-only)
+  - [Camera + TouchDesigner](#kinect--touchdesigner-windows-only)
   - [Ableton Suite](#ableton-suite-1)
   - [Ableton Standard / Lite](#ableton-standard--lite-1)
   - [SuperCollider](#supercollider-2)
@@ -30,7 +30,7 @@
 
 ## Downloads
 
-- [Download the examples (SoundInMotion](https://github.com/inkuele/SoundInMotion/releases/latest)
+- [Download the examples SoundInMotion](https://github.com/inkuele/SoundInMotion/releases/latest)
 
 ---
 
