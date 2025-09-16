@@ -16,7 +16,7 @@
   - [Ableton Standard / Lite](#ableton-standard--lite)
   - [SuperCollider](#supercollider-1)
 - [Video Camera Tracking](#video-camera-tracking)
-  - [Camera + TouchDesigner](#kinect--touchdesigner-windows-only)
+  - [Camera + TouchDesigner](#video-camera-touchdesigner)
   - [Ableton Suite](#ableton-suite-1)
   - [Ableton Standard / Lite](#ableton-standard--lite-1)
   - [SuperCollider](#supercollider-2)
@@ -139,7 +139,7 @@ Make sure **smartphone** and **laptop** are connected to the **same WiFi** netwo
 
 ## Video Camera Tracking
 
-### Video Camera + TouchDesigner (Windows only)
+### Video Camera + TouchDesigner
 
 - Install TouchDesigner
 - Connect the webcam to your computer (if not already connected)
